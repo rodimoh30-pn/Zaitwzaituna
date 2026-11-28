@@ -47,4 +47,10 @@ Nora farrag
 
 ## 8. Project Files | ملفات المشروع
 <img width="1920" height="1080" alt="White Simple Business Model Canvas Whiteboard" src="https://github.com/user-attachments/assets/f549bb6b-bf3e-42a4-935f-de02b903a36b" />
+## 8. Project Files | ملفات المشروع
 
+- [Brand Brief](Zeit%20%26%20zaituna%20%28Brief%29.pdf)
+- [Brief Summary](Zait%20%26%20zaituna%20_Brief%20summary_%20.pdf)
+- [Business Overview, Vision & Mission](business%20overview%20%2C%20vision%20%2C%20mission.pdf)
+- [Market Research](ZaitZaituna_Market_Market_Research.pdf)
+- [Marketing Research & STP](marketing%20research%20%2B%20STP.pdf)
