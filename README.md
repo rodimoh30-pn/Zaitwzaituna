@@ -1,4 +1,4 @@
-# Zait & Zaituna | زيت وزيتونة 🫒
+# Zait & Zaituna | زيت وزيتونة 
 
 > Brand launch marketing project for an Egyptian olive oil brand, sold online-first in 1 L and ½ L tin packaging.
 
