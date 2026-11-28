@@ -44,10 +44,6 @@ Following the SOSTAC model:
 
 ## 7. Instructor | المحاضر
 Nora farrag
-[Tools Used.docx](https://github.com/user-attachments/files/35553723/Tools.Used.docx)
-[marketing research + STP.docx](https://github.com/user-attachments/files/35553722/marketing.research.%2B.STP.docx)
-[business overview , vision , mission.pdf](https://github.com/user-attachments/files/35553721/business.overview.vision.mission.pdf)
-<img width="1920" height="1080" alt="Business Model Canvas_" src="https://github.com/user-attachments/assets/2ed98b37-d845-4b93-a027-de1431c637d6" />
 
 ## 8. Project Files | ملفات المشروع
 <img width="1920" height="1080" alt="White Simple Business Model Canvas Whiteboard" src="https://github.com/user-attachments/assets/f549bb6b-bf3e-42a4-935f-de02b903a36b" />
@@ -55,5 +51,7 @@ Nora farrag
 [ZaitZaituna_Market_Market_Research.docx](https://github.com/user-attachments/files/35553712/ZaitZaituna_Market_Market_Research.docx)
 [Zait & zaituna _Brief summary_ .pdf](https://github.com/user-attachments/files/35553710/Zait.zaituna._Brief.summary_.pdf)
 [Tools.docx](https://github.com/user-attachments/files/35553709/Tools.docx)
-
+[Tools Used.docx](https://github.com/user-attachments/files/35553723/Tools.Used.docx)
+[marketing research + STP.docx](https://github.com/user-attachments/files/35553722/marketing.research.%2B.STP.docx)
+[business overview , vision , mission.pdf](https://github.com/user-attachments/files/35553721/business.overview.vision.mission.pdf)
 
